@@ -5,9 +5,9 @@ Version 2.0 keeps the familiar fluent API (`setFrom()`, `setTo()`,
 error model and the requirements. This page lists every breaking change and how
 to adapt.
 
-## 1. PHP 8.1 is required
+## 1. PHP 8.2 is required
 
-The minimum version was raised from 7.4 to **8.1**.
+The minimum version was raised from 7.4 to **8.1** in 2.0.0 and to **8.2** in 3.0.0. Run PHP **8.2** or newer.
 
 ## 2. The facade is autoloaded
 
@@ -117,7 +117,7 @@ See the project's `CHANGELOG.md` for the complete list.
 
 ## Quick checklist
 
-- [ ] Running PHP 8.1+
+- [ ] Running PHP 8.2+
 - [ ] Wrapped `send()` (and the `set*` calls) in `try { … } catch (MailerException $e)`
 - [ ] Removed any `if ($mailer->send())` checks
 - [ ] Replaced direct public-property access with config/`set*()`
